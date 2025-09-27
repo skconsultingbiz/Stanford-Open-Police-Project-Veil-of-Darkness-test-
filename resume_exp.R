@@ -1,14 +1,3 @@
-# Econ 5/Poli 5D, Lab 6
-#
-# Please complete the code below. 
-#
-# Remember that you can use help() if you forget the syntax for a function or type 
-# ?functionname
-################################################################################
-
-# Part 0 : Learning some basics
-# remove all objects from current environment 
-# this is the equivalent of clear all in Stata
 rm(list = ls())
 
 # 1.  create an object called add that is 5 + 12
